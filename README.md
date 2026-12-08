@@ -36,4 +36,5 @@
   <img width="80%" src="https://streak-stats.demolab.com/?user=usefexe&amp;theme=dark&amp;background=0D1117&amp;hide_border=true&amp;ring=FFDE21&amp;fire=7BCAFF&amp;currStreakLabel=FFDE21" alt="GitHub contribution streak" />
 </div>
 
-<img width="100%" src="./assets/footer.svg" alt="Limitless — Build. Debug. Repeat. Curiosity is my favorite framework." />
+<img width="100%" src="./assets/footer.svg" alt="Limitless — Build. Debug. Repeat. Curiosity is my favorite framework."  />
+/////
